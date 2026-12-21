@@ -6,13 +6,13 @@
         <description>Most recent changes with links to updates.</description>
         <language>zh-CN</language>
         <item>
-            <title>Version 0.1.3</title>
-            <pubDate>Mon, 21 Dec 2026 20:20:46 +0800</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+            <title>Version 0.1.4</title>
+            <pubDate>Mon, 21 Dec 2026 20:22:18 +0800</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[v0.1.3：修复 Release 版一启动就崩溃（Hardened Runtime 下 LuaJIT 缺 JIT 权限），entitlements 加 allow-jit/allow-unsigned-executable-memory]]></description>
-            <enclosure url="https://github.com/zlizpro/eaves-sparrow/releases/download/v0.1.3/Yanque-0.1.3.zip" sparkle:edSignature="utVSxeXDHLeA5JBup/QAt+K/DC3XMs3XSkSr9jJYbaxymyXLpO5sg9tQ3rTIE0/yvRTUz8el8SdSnuxi6W7SDQ==" length="46668156" type="application/octet-stream" />
+            <description><![CDATA[v0.1.4：迎新页图标换正式 App 图标、底部 TheBoringTeam 签名换成「檐雀 · Eaves Sparrow」；含 Hardened Runtime / LuaJIT 启动崩溃修复]]></description>
+            <enclosure url="https://github.com/zlizpro/eaves-sparrow/releases/download/v0.1.4/Yanque-0.1.4.zip" sparkle:edSignature="MOhki6n6pOUQxDC/Ih+8rhj973LbYTw7puPX9a8gN/i1UdR9zhXFO7+JEWPpIEIp0RvcdUG3qLX0jux2ZCTRAg==" length="46642343" type="application/octet-stream" />
         </item>
         <item>
             <title>Version 0.1.2</title>
